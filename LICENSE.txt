@@ -1,0 +1,161 @@
+CutOpt Pro - Yazılım Lisans Sözleşmesi
+========================================
+
+Copyright (C) 2024-2026 CutOpt Solutions
+Tüm hakları saklıdır.
+
+ÖNEMLI - DİKKATLİCE OKUYUNUZ
+
+Bu Yazılım Lisans Sözleşmesi ("Sözleşme"), CutOpt Solutions ("Lisans Veren")
+ile bu yazılımı kullanan kişi veya kuruluş ("Lisans Alan") arasındaki yasal
+bir anlaşmadır.
+
+Bu yazılımı yükleyerek, kopyalayarak veya kullanarak bu sözleşmenin
+şartlarını kabul etmiş olursunuz.
+
+1. LİSANS VERİLMESİ
+-------------------
+Lisans Veren, Lisans Alan'a aşağıdaki haklarla sınırlı, münhasır olmayan,
+devredilemez bir lisans verir:
+
+a) Yazılımı tek bir bilgisayarda kullanma hakkı
+b) Yedekleme amacıyla bir kopya oluşturma hakkı
+c) Yazılım tarafından üretilen çıktıları ticari amaçlarla kullanma hakkı
+
+2. KISITLAMALAR
+---------------
+Lisans Alan aşağıdaki eylemleri yapamaz:
+
+a) Yazılımı kopyalayamaz, çoğaltamaz veya dağıtamaz
+b) Yazılımı tersine mühendislik, kaynak kodunu çıkarma veya
+   decompile etme işlemlerine tabi tutamaz
+c) Yazılımı kiraya veremez, ödünç veremez veya satamaz
+d) Lisans bilgilerini değiştiremez, kaldıramaz veya atlatmaya çalışamaz
+e) Yazılımı birden fazla bilgisayarda aynı anda kullanamaz
+   (Lisans sayısınca)
+
+3. LİSANS TÜRLERİ
+-----------------
+
+TRIAL (Deneme Lisansı):
+- Süre: 15 gün (ücretsiz)
+- Özellikler: Maks 5 proje, 100 parça, Sürükle-bırak kapalı, Excel/PDF export kapalı
+- Ticari Kullanım: Sınırlandırılmıştır
+- Destek: E-posta desteği
+
+BASIC LİSANS:
+- Süre: Yıllık (tek bilgisayara kilitli)
+- Özellikler: Sınırsız proje ve parça, Excel/PDF export, Drive Sync kapalı
+- Ticari Kullanım: İzin verilir
+- Destek: E-posta desteği
+
+PROFESSIONAL LİSANS:
+- Süre: Yıllık (tek bilgisayara kilitli)
+- Özellikler: Tüm özellikler, sınırsız proje ve parça, Excel/PDF export, Drive Sync, Toplu Import, Sürükle-bırak
+- Ticari Kullanım: İzin verilir
+- Destek: Öncelikli e-posta desteği
+
+4. ÖDEME VE CİHAZ YÖNETİMİ
+--------------------
+a) Lisans ücreti, seçilen plana göre belirlenir. Güncel fiyatlar için iletişime geçin.
+b) Lisans, donanım kimliği (Machine ID) ile tek bir makineye kilitlenir.
+c) Başka bir bilgisayara taşınması yeni bir lisans gerektirebilir veya destek onayıyla yapılabilir.
+d) Ödenen ücretler geri iade edilmez.
+
+5. FİKRİ MÜLKİYET HAKLARI
+-------------------------
+a) Yazılımın tüm hakları Lisans Veren'e aittir
+b) Bu sözleşme herhangi bir fikri mülkiyet hakkı devretmez
+c) Yazılım, ticari sır ve telif hakkı yasalarıyla korunmaktadır
+
+6. GARANTİ SINIRLAMASI
+----------------------
+YAZILIM "OLDUĞU GİBİ" SUNULMAKTADIR. LİSANS VEREN HİÇBİR GARANTİ
+VERMEMEKTEDİR:
+
+a) Yazılımın hatasız çalışacağına dair garanti verilmez
+b) Yazılımın kesintisiz çalışacağına dair garanti verilmez
+c) Yazılımın belirli bir amaca uygun olduğuna dair garanti verilmez
+d) Yazılımın kullanımından kaynaklanan veri kaybından
+   Lisans Veren sorumlu değildir
+
+7. SORUMLULUK SINIRLAMASI
+-------------------------
+HİÇBİR KOŞULDA LİSANS VEREN AŞAĞIDAKI DURUMLARDAN SORUMLU OLMAYACAKTIR:
+
+a) Dolaylı, arızi veya sonuç olarak ortaya çıkan zararlar
+b) Kar kaybı, veri kaybı veya iş kesintisi
+c) Yazılımın kullanımından veya kullanılamamasından kaynaklanan zararlar
+
+Maksimum sorumluluk tutarı, ödenen lisans ücretiyle sınırlıdır.
+
+8. SÖZLEŞME İPTALİ
+------------------
+Lisans Veren, aşağıdaki durumlarda sözleşmeyi iptal edebilir:
+
+a) Lisans Alan sözleşme şartlarını ihlal ederse
+b) Lisans ücreti ödenmezse
+c) Yazılım izinsiz kopyalanır veya dağıtılırsa
+
+Sözleşme iptal edildiğinde:
+- Yazılımın tüm kopyaları silinmelidir
+- Kullanım hakkı sona erer
+- Ödenen ücretler iade edilmez
+
+9. VERİ KORUMA VE GİZLİLİK
+--------------------------
+a) Yazılım, kullanıcı verilerini yerel olarak saklar
+b) Lisans doğrulama tamamen çevrimdışı çalışır, internet bağlantısı gerekmez
+c) Kişisel veriler, KVKK uyarınca işlenir
+d) Yazılım dışarıya herhangi bir veri göndermez
+
+10. GÜNCELLEME VE DESTEK
+------------------------
+a) Küçük güncellemeler (2.x) ücretsizdir
+b) Büyük sürüm yükseltmeleri (3.0) ek ücrete tabidir
+c) Teknik destek, lisans türüne göre değişir
+d) Destek süresi, lisans süresiyle sınırlıdır
+
+11. HUKUKİ BİLDİRİMLER
+----------------------
+a) Bu sözleşme, Türkiye Cumhuriyeti yasalarına tabidir
+b) İhtilaflar, İstanbul Mahkemeleri'nde çözülecektir
+c) Sözleşme değişiklikleri yazılı olarak yapılmalıdır
+d) Sözleşmenin bir maddesi geçersiz olursa, diğer maddeler geçerliliğini korur
+
+12. ÜÇüNCÜ TARAF BİLEŞENLER
+---------------------------
+Yazılım, aşağıdaki açık kaynak bileşenleri içerir:
+
+- PySide6 (LGPL 3.0)
+- NumPy (BSD)
+- Pandas (BSD 3-Clause)
+- Matplotlib (PSF)
+- ReportLab (BSD-like)
+- Pillow (PIL License)
+- OpenPyXL (MIT)
+- Cryptography (Apache/BSD)
+
+Bu bileşenlerin lisans şartları, ilgili kütüphanelerin
+lisans dosyalarında belirtilmiştir.
+
+13. DIŞA AKTARMA KISITLAMALARI
+-------------------------------
+Yazılım, uluslararası dışa aktarma kontrol yasalarına tabidir.
+Yazılımı yasal olmayan bölgelere aktarmak yasaktır.
+
+14. İLETİŞİM BİLGİLERİ
+----------------------
+CutOpt Solutions
+E-posta: info@cutopro.com
+Telefon: 0553 587 54 96
+Türkiye
+
+---
+
+BU SÖZLEŞME SON GÜNCELLEME TARİHİ: 2026-03-24
+SÖZLEŞME VERSİYONU: 2.0
+
+YAZILIMI KULLANARAK BU SÖZLEŞME ŞARTLARıNı KABUL ETMİŞ OLURSUNUZ.
+
+© 2024-2026 CutOpt Solutions. Tüm hakları saklıdır.

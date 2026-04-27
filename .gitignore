@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+dist/
+build/
+logs/
+projeler/
+*.lic
+*.xlsx
+*.pdf
+stok_data.json

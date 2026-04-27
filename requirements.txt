@@ -1,0 +1,35 @@
+# CutOpt Pro - Gerekli Python Paketleri
+# =========================================
+
+# Qt Framework (GUI)
+PySide6>=6.10.0
+
+# Veri İşleme
+numpy>=2.0.0
+pandas>=3.0.0
+
+# Grafik ve Görselleştirme
+matplotlib>=3.10.0
+
+# Bilimsel Hesaplama (Gelişmiş optimizasyon algoritmaları için opsiyonel)
+scipy>=1.11.0
+
+# Excel İşlemleri (zorunlu)
+openpyxl>=3.1.0
+
+# PDF Export Özellikleri (zorunlu)
+reportlab>=4.0.0
+
+# QR Kod Üretimi (PDF raporlar için)
+qrcode[pil]>=7.4.0
+
+# Resim İşleme (QR kod ve PDF için)
+pillow>=10.0.0
+
+# Lisans Sistemi - RSA İmzalama
+cryptography>=41.0.0
+
+# Bulut Entegrasyonu (Google Drive)
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.1.0
