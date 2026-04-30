@@ -445,7 +445,7 @@ class App(QMainWindow):
 
         sidebar_layout.addStretch()
 
-        self.versiyon_lbl = QLabel("v2.0.2")
+        self.versiyon_lbl = QLabel("v2.0.3")
         self.versiyon_lbl.setStyleSheet(
             f"color: {RENKLER['orange']}; font-size: 8pt; padding: 8px; letter-spacing: 1px;")
         self.versiyon_lbl.setAlignment(Qt.AlignmentFlag.AlignCenter)

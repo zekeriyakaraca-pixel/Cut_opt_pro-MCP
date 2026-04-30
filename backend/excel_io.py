@@ -59,10 +59,10 @@ def parse_xlsx(filepath, sheet_name=None):
         mapping = {} 
         
         keywords = {
-            "poz":     ["poz", "parça no", "marka", "id", "pos", "no", "etiket", "markalama"],
+            "poz":     ["poz", "parça no", "marka", "id", "pos", "no", "etiket", "markalama", "pz"],
             "cinsi":   ["cinsi", "profil", "tip", "section", "shape", "material", "malzeme", "mazleme", "parça adı", "adı"],
-            "uzunluk": ["uzunluk", "boy", "length", "mm", "l(mm)", "l (mm)", "kesim boyu"],
-            "adet":    ["adet", "miktar", "qty", "count", "quantity", "pcs", "tane", "sayı"],
+            "uzunluk": ["uzunluk", "boy", "length", "mm", "l(mm)", "l (mm)", "kesim boyu", "size"],
+            "adet":    ["adet", "miktar", "qty", "count", "quantity", "pcs", "tane", "sayı", "sayi", "ad.", "ad ", "qnt", "toplam"],
             "kalite":  ["kalite", "grade", "kal", "malz.", "çelik", "s235", "s355"],
             "aciklama":["açıklama", "not", "description", "remark", "info", "detay", "notlar", "bilgi", "açiklama"]
         }
